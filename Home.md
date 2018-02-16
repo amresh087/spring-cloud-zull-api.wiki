@@ -11,7 +11,12 @@ here 8079 is port of zuul server
 
 **### server**
 
-server is microservice branch
+Server is microservice branch
+
+If you want send request from client side mean Load balancing 
+
+
+
 
 
 
