@@ -1,5 +1,14 @@
+
 ### **Welcome to the spring-cloud-zull-api wiki!**
 
+Technology which is used
+* **Eureka**
+* **Zuul**
+* **Ribbon**
+* **Hyptic**
+* **Springboot**
+* **MongoDb**
+* **Spring Data**
 
 if you want hit url server but using zuul port or you want transfer request from zuul.
 
