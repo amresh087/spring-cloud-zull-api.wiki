@@ -16,6 +16,7 @@ http://localhost:8079/api/server/rest/persons/all
 
 here 8079 is port of zuul server  
 
+
 **## api** is root path from zuul section
 
 **### server**
