@@ -2,7 +2,7 @@
 ### **Welcome to the spring-cloud-zull-api wiki!**
 
 Technology which is used
-* **Eureka**
+* **Eureka alternative (consul, zookeeper) **
 * **Zuul**
 * **Ribbon**
 * **Hyptic**
